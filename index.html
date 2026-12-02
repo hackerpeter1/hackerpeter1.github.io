@@ -1,313 +1,1540 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="jemdoc.css" type="text/css" />
-<link rel="shortcut icon" href="favicon.ico" />
-<link rel="bookmark" href="favicon.ico" type="image/x-icon"　/>
-<title>Xu, Yanze (许延泽)</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Yanze Xu (许延泽) — Explainable AI &amp; Speech Processing Researcher</title>
+  <meta name="description" content="Personal academic homepage of Dr. Yanze Xu (许延泽), Ph.D. from CVSSP, University of Surrey. Research in Explainable AI (XAI), Speaker Recognition, Timbre Analysis, and Paralinguistic Recognition." />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            ink: {
+              900: '#0F172A',
+              700: '#334155',
+              500: '#64748B',
+            },
+            accent: {
+              DEFAULT: '#1D4ED8',
+              soft: '#EFF6FF',
+              teal: '#0D9488',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .hero-wave-bg {
+      background-image:
+        radial-gradient(circle at 85% 15%, rgba(29, 78, 216, 0.08), transparent 45%),
+        radial-gradient(circle at 10% 80%, rgba(13, 148, 136, 0.07), transparent 40%);
+    }
+    .dark .hero-wave-bg {
+      background-image:
+        radial-gradient(circle at 85% 15%, rgba(59, 130, 246, 0.14), transparent 45%),
+        radial-gradient(circle at 10% 80%, rgba(20, 184, 166, 0.10), transparent 40%);
+    }
+    .pub-card {
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+    .pub-card:hover {
+      transform: translateY(-2px);
+    }
+    .toast-enter {
+      animation: toastIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
 </head>
-<body>
-<table summary="Table for page layout." id="tlayout">
-<tr valign="top">
-<td id="layout-menu">
-<div class="menu-category">Menu</div>
-<div class="menu-item"><a href="index.html" class="current">Home</a></div>
-<div class="menu-item"><a href="https://scholar.google.com/citations?user=pbWd-_oAAAAJ&hl=en&inst=15262737669262836719&oi=ao">Google Scholar</a></div>
-<div class="menu-item"><a href="https://orcid.org/0000-0001-9736-5548">ORCID</a></div>
-<div class="menu-item"><a href="https://github.com/hackerpeter1">GitHub</a></div>
-<!-- <div class="menu-item"><a href="http://snailwish.com/">Blog</a></div> -->
-</td>
-<td id="layout-content">
-<div id="toptitle">
-<h1>Xu, Yanze (许延泽) </h1>
-</div>
-<table class="imgtable"><tr><td>
-<a href="https://hackerpeter1.github.io"><img src="photo/bio.jpg" alt="alt text" width="131px" height="160px" /></a>&nbsp;</td>
-<td align="left"><p>PHD, <br />
-Centre for Vision, Speech and Signal Processing (CVSSP), <br />
-University of Surrey, <br />
-Guildford, UK <br /> 
-E-mail: <a href="mailto:yanze.xu@outlook.com">yanze.xu@outlook.com</a></p>
-</td></tr></table>
-<h2>About me</h2>
-<p>
-I received the B.S. degree in Software Engineering from Sun Yat-sen University in 2020.
-I obtained my PhD from the University of Surrey, where I completed my dissertation,
-<a href="https://www.surrey.ac.uk/events/20251114-towards-explainable-speaker-recognition-neural-networks">
-<i>Towards Explainable Speaker Recognition Neural Networks</i>
-</a>,
-under the supervision of
-<a href="https://www.kcl.ac.uk/people/mark-plumbley">Prof. Mark D. Plumbley</a>
-and
-<a href="http://personal.ee.surrey.ac.uk/Personal/W.Wang/index.html">Prof. Wenwu Wang</a>.
-</p>
-<h2>Research</h2>
-<p>My research interests include: </p>
-<ul>
-<li><p>Timbre analysis</p>
-</li>
-<li><p>Speaker Recognition</p>
-</li>
-<li><p>Paralinguistic Recognition</p>
-</li>
-<li><p>Explainable AI</p>
-</li>
-</ul>
-<h3>Highlight work</h3>
-<ul>
+<body class="bg-[#FAFAF9] text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 selection:bg-blue-100 selection:text-blue-900 dark:selection:bg-blue-900/50 dark:selection:text-blue-100">
 
-<li><p>
-<b>Xu, Y.</b>, Plumbley, M. D., and Wang, W., 2026.
-"Explainable AI in Speaker Recognition -- Attention Map Visualisation and Evaluation".
-<i>arXiv preprint arXiv:2606.22901</i>.
-<a href="https://arxiv.org/abs/2606.22901">[paper]</a>
-</p></li>
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#FAFAF9]/85 dark:bg-slate-950/85 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-700 to-teal-600 text-white font-serif font-semibold text-sm flex items-center justify-center shadow-sm group-hover:shadow transition-shadow">YX</span>
+        <div class="leading-tight">
+          <span class="font-semibold text-sm tracking-tight text-slate-900 dark:text-white block">Yanze Xu</span>
+          <span class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:block">许延泽 · Ph.D.</span>
+        </div>
+      </a>
 
-<li><p>
-<b>Xu, Y.</b>, Wang, W., and Plumbley, M. D., 2026.
-"Explainable AI in Speaker Recognition -- Making Latent Representations Understandable".
-<i>arXiv preprint arXiv:2604.23354</i>.
-<a href="https://arxiv.org/abs/2604.23354">[paper]</a>
-</p></li>
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300" aria-label="Primary">
+        <a href="#about" data-i18n="nav_about" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-colors">About</a>
+        <a href="#research" data-i18n="nav_research" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-colors">Research</a>
+        <a href="#publications" data-i18n="nav_publications" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-colors">Publications</a>
+        <a href="#education" data-i18n="nav_education" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-colors">Background</a>
+        <a href="#contact" data-i18n="nav_contact" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-slate-900 dark:hover:text-white transition-colors">Contact</a>
+      </nav>
 
-<li><p>
-<b>Xu, Y.</b>, Wang, W., Cui, H., Xu, M. and Li, M., 2022. "Paralinguistic singing attribute recognition using supervised machine learning for describing the classical tenor solo singing voice in vocal 
-pedagogy". EURASIP Journal on Audio, Speech, and Music Processing, 2022(1), pp.1-16. <a href="https://github.com/hackerpeter1/SVQTD">[code]</a> <a href="https://asmp-eurasipjournals.springeropen.com/articles/10.1186/s13636-022-00240-z">[paper]</a> 
-<a href="https://yanzexu.xyz/SVQTD/">[page]</a> 
-</p></li>
+      <div class="flex items-center gap-2">
+        <button id="langToggle" type="button" class="px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Switch language">
+          中文
+        </button>
+        <button id="themeToggle" type="button" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle dark mode">
+          <i data-lucide="moon" id="themeIconMoon" class="w-4 h-4"></i>
+          <i data-lucide="sun" id="themeIconSun" class="w-4 h-4 hidden"></i>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
 
-</ul>
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
+      <a href="#about" data-i18n="nav_about" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
+      <a href="#research" data-i18n="nav_research" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Research</a>
+      <a href="#publications" data-i18n="nav_publications" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Publications</a>
+      <a href="#education" data-i18n="nav_education" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Background</a>
+      <a href="#contact" data-i18n="nav_contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
+    </div>
+  </header>
 
-<!-- <h3>Under review</h3> -->
-<!-- <ol>
-<li><p>Y. Lin, W. Zhang, <b>X. Zhou</b>, F. Lin*, W. Zeng, L. Zou*, Y. Liu, P. Wu, "Knowledge-aware Reasoning with Self-supervised Reinforcement Learning for Explainable Recommendation in MOOCs".</p>
-</li> 
-<li><p>M. Chen, T. Ma, and <b>X. Zhou</b>*, "CoGraph: Co-occurrence Graph for Recommendation".</p>
-</li>
-<li><p>M. Chen, T. Ma, and <b>X. Zhou</b>*, "GraphAE: Graph AutoEncoders for Drug-Target Interaction Prediction".</p> 
-</ol> -->
-<!-- <h3>Other publications</h3>
-<ol> -->
-<!-- <li><p>W. Zhang, Y. Lin, Y. Liu, P. Wu, F. Lin*, and <b>X. Zhou</b>*, "Self-Supervised Reinforcement Learning with Dual-reward for Knowledge-aware Recommendation", <i>Applied Soft Computing</i>, Oct. 2022. (IF = 8.263) [<a href="pub/SSRL.pdf">pdf</a>][<a href="https://github.com/XiuzeZhou/cocnn">code</a>]</p>
-</li>
-<li><p>M. Chen, T. Ma, and <b>X. Zhou</b>*, "CoCNN: Co-occurrence CNN for Recommendation", <i>Expert Systems with Applications</i>, Jun. 2022, 195, pp. 116595. (IF = 8.665) [<a href="pub/CoCNN.pdf">pdf</a>][<a href="https://github.com/XiuzeZhou/cocnn">code</a>]</p>
-</li>
-<li><p>M. Chen, Y. Li, <b>X. Zhou</b>*, "CoNet: Co-occurrence Neural Networks for Recommendation", <i>Future Generation Computer Systems</i>, Nov. 2021, 124, pp. 308-314. (IF = 7.307) [<a href="pub/conet.pdf">pdf</a>][<a href="https://github.com/XiuzeZhou/conet">code</a>]</p>
-</li>
-<li><p>M. Chen, <b>X. Zhou</b>*, "DeepRank: Learning to Rank with Neural Networks for Recommendation", <i>Knowledge-Based Systems</i>, Dec. 2020, 209, pp. 106478. (IF = 8.139) [<a href="pub/DeepRank.pdf">pdf</a>][<a href="https://github.com/XiuzeZhou/deeprank">code</a>]</p>
-</li>
-<li><p>D. Chen, W. Hong, and <b>X. Zhou</b>*, "Transformer Network for Remaining Useful Life Prediction of Lithium-Ion Batteries", <i>IEEE Access</i>, 2022, 10, pp. 19621-19628. (IF = 3.367) [<a href="pub/Transformer.pdf">pdf</a>][<a href="https://github.com/XiuzeZhou/RUL">code</a>]</p>
-</li>
-<li><p>X. Wu, W. Zeng, F. Lin*, and <b>X. Zhou</b>, "NeuRank: Learning to Ranking with Neural Networks for Drug-Target Interaction Prediction", <i>BMC Bioinformatics</i>, Nov. 2021, 22, pp. 567. (IF = 3.328) [<a href="pub/neurank.pdf">pdf</a>][<a href="https://github.com/XiuzeZhou/conet">code</a>]</p>
-</li>
-<li><p><b>X. Zhou</b>* and S. Wu, "Rating LDA Model for Collaborative Filtering", <i>Knowledge-Based Systems</i>, Oct. 2016, 110, pp. 135-143. (IF = 8.139) [<a href="pub/RLDA.pdf">pdf</a>]</p>
-</li>
-<li><p>K. Li, <b>X. Zhou</b>, F. Lin*, W. Zeng, B. Wang, and G. Alterovitz, "Sparse Online Collaborative Filtering with Dynamic Regularization", <i>Information Sciences</i>, Dec. 2019, 505, pp. 535-548. (IF = 8.233) [<a href="pub/SOCF.pdf">pdf</a>]</p>
-</li>
-<li><p><b>X. Zhou</b>, W. Shu, F. Lin*, and B. Wang, "Confidence-Weighted Bias Model for Online Collaborative Filtering", <i>Applied Soft Computing</i>, Sep. 2018, 70, pp. 1042-1053. (IF = 8.263)</p>
-</li>
-<li><p>K. Li, <b>X. Zhou</b>, F. Lin*, W. Zeng, and G. Alterovitz, "Deep Probabilistic Matrix Factorization Framework for Online Collaborative Filtering", <i>IEEE Access</i>, Mar. 2019, 7, pp. 56117-56128. (IF = 3.367)</p>
-</li>
-<li><p>F. Lin, <b>X. Zhou</b>, and W. Zeng*, "Sparse Online Learning for Collaborative Filtering", <i>International Journal of Computers Communications & Control</i>, Apr. 2016, 11 (2), pp. 248-258. (IF = 2.093)</p>
-</li>
-<li><p>S. Lu, H. Chen, <b>X. Zhou</b>, B. Wang, H. Wang*, and Q. Hong, "Graph-Based Collaborative Filtering with MLP", <i>Mathematical Problems in Engineering</i>, Dec. 2018, 2018, pp. 1-10. (IF = 1.305)</p>
-</li>
-<li><p><b>X. Zhou</b>, F. Lin*, L. Yang, J. Nie, Q. Tan, W. Zeng, and N. Zhang, "Load Balancing Prediction Method of Cloud Storage based on Analytic Hierarchy Process and Hybrid Hierarchical Genetic Algorithm", <i>SpringerPlus</i>, Nov. 2016, 5 (1), pp. 1989-2012. (IF = 1.780)</p>
-</li>
-<li><p><b>X. Zhou</b>*, and S. Wu, "The Biterm Author Topic in the Sentences Model for E-Mail Analysis", <i>IEICE Transactions on Information and Systems</i>, Aug. 2017, E100.D (8), pp. 1852-1859. (IF = 0.449)</p>
-</li> -->
-</ol>
-<!-- <p><b>Note</b>: * indicates the corresponding author.</p> -->
-<p><a href="https://scholar.google.com/citations?user=pbWd-_oAAAAJ&hl=en&inst=15262737669262836719&oi=ao">Full list of publications in Google Scholar</a>.</p>
-<!-- <h3>Academic service</h3>
-<p><b>Reviewer</b></p>
-<ul>
-<li><p>IEEE Transactions on Industrial Informatics</p>
-</li>
-<li><p>IEEE Access</p>
-</li>
-<li><p>ACM Transactions on Knowledge Discovery from Data</p>
-</li>  
-<li><p>Mathematical Problems in Engineering</p>
-</li>
-</ul> -->
-<!-- <p><a href="https://publons.com/researcher/3034188/xiuze-zhou/">More details in Publons</a></p> -->
-<!-- <h2>Projects</h2>
-<ol>
-<li><p>Advertising Platform Development, 01.2022-Present</p></li>
-<ul>
-<li><p>Provide advertising strategies and solutions for advertisers to maximize revenue</p>
-</li>
-<li><p>Provide automated advertising instead of manual selection</p>
-</li>
-<li><p>Use users' history information to build their profiles, and then select the target users</p>
-</li>
-</ul>
-<li><p>Campus Recommender System, 03.2021-12.2021</p></li>
-<ul>
-<li><p>Built user profiles based on the data crawled from websites</p>
-</li>
-<li><p>Recommended information, such as courses from MOOC, and publications from Arxiv, to students</p>
-</li>
-<li><p>Recommended information from within and outside the university based on faculty research, courses taught, and interests</p>
-</li>
-</ul>
-<li><p>Online Education Explainable Recommender System, NSFC, 06.2018-12.2018</p></li>
-<ul>
-<li><p>Summarized over 500,000 exercises and classified their knowledge points from all subjects</p>
-</li>
-<li><p>Applied matrix factorization for online learning and recommendation of exercises based on interaction of users</p>
-</li>
-<li><p>Added latent features learned by neural networks from exercises to online matrix factorization for better performance</p>
-</li>
-</ul>
-<li><p>Development of Memorizing Words APP, 06.2017-02.2018</p></li>
-<ul>
-<li><p>Extracted the records of memorizing words of over 100,000 users from a database</p>
-</li>
-<li><p>Counted the pairs of error words with the co-occurrence rate to obtain a co-occurrence table</p>
-</li>
-<li><p>Provided words, along with situation pictures, to enhance memory and showed co-occurrence words from a table</p>
-</li>
-</ul>
-<li><p>Analysis of Film Review from <i>Douban.com</i>, 09.2016-03.2017</p></li>
-<ul>
-<li><p>Crawled film reviews and ratings from websites</p>
-</li>
-<li><p>Segmented words and cleaned and processed texts</p>
-</li>
-<li><p>Added features learned by neural networks to matrix factorization to predict movie's ratings</p>
-</li>
-</ul>
-<li><p>Topics Analysis on <i>Weibo</i>, 05.2015-02.2016</p></li>
-<ul>
-<li><p>Crawled Weibo messages from websites</p>
-</li>
-<li><p>Segmented words, cleaned and processed texts, converted the data for storage and analytics</p>
-</li>
-<li><p>Built a topic model LDA by C<tt></tt> and applied it to obtain topics of Weibo for discovering hot events</p>
-</li>
-</ul>
-<li><p>Email-Based User Relationship Analysis, 10.2014-02.2015</p></li>
-<ul>
-<li><p>Cleaned and processed the contents of over 100,000 emails to obtain message bodies</p>
-</li>
-<li><p>Built an author-topic model with biterm pattern by C<tt></tt></p>
-</li>
-<li><p>Used model to identify relationships between users based on communication contents</p>
-</li>
-</ul>
-<li><p>Smart Home System, 03.2011-02.2012</p></li>
-<ul>
-<li><p>Designed and built a hardware system including PCB, sensors, and single-chip microcomputer</p>
-</li>
-<li><p>Developed a program of single-chip microcomputer with language C to realize the function of the system</p>
-</li>
-<li><p>Developed a human-computer interaction software with C# for signal reception, processing, and transmission</p>
-</li>
-</ul>
-</ol>
-<h2>Education</h2>
-<p>M.E., Pattern Recognition and Intelligent Systems, <a href="https://www.xmu.edu.cn/">Xiamen University</a>, 06.2016</p>
-<ul>
-<li><p>Awards: Principal Level Scholarship (1st in admission)</p>
-</li>
-<li><p>Main Courses: Machine Learning, Design of Neural Networks, Digital Image Processing, Time Series Analysis, Pattern Recognition, Data Mining and Its Application, Artificial Intelligent: Theory and Application, Recommender System.</p>
-</li>
-</ul>
-<p>B.E., Automation, <a href="http://www.zust.edu.cn/">Zhejiang University of Science and Technology</a>, 06.2012</p>
-<ul>
-<li><p>Main Courses: C Programming, Embedded Systems, Computer Network and Communication, Computer Control System.</p>
-</li>
-</ul>
-<h3>Competitions and awards</h3>
-<ol>
-<li><p>First-Class Scholarship, Zhejiang University of Science and Technology, 10.2011</p>
-</li>
-<li><p>National Encouragement Scholarship, 12.2011 & 12.2010</p>
-</li>
-<li><p>The 2nd Prize in the National Advanced Mathematics Contest for Undergraduates (Zhejiang), 12.2011</p>
-</li>
-<li><p>The 2nd Prize in the Zhejiang Advanced Mathematics Contest for Undergraduates, 04.2011</p>
-</li>
-<li><p>The 3rd Prize in the Zhejiang Advanced Mathematics Contest for Undergraduates, 10.2009 & 04.2010</p>
-</li>
-<li><p>The 3rd Prize in the Zhejiang Physics Contest for Undergraduates, 12.2009 & 12.2010</p>
-</li>
-<li><p>The 1st Prize in the Electronics Design Contests, Zhejiang University of Science and Technology, 12.2010</p>
-</li>
-</ol>
-<h3>Activities</h3>
-<ol>
-<li><p>Teaching Assistant, Xiamen University, 09.2013-01.2014</p></li>
-<ul>
-<li><p>Guided freshmen in the subjects of Advanced Mathematics and Programming C and taught some learning skills</p>
-</li>
-</ul>
-<li><p>Assistant Mentor, Zhejiang University of Science and Technology, 09.2010-06.2011</p></li>
-<ul>
-<li><p>Led freshmen to adapt quickly to their new environment and helped them solve their study problems</p>
-</li>
-</ul>
-<li><p>Journalist, Press Corps of Zhejiang University of Science and Technology, 12.2008-06.2011</p></li>
-<ul>
-<li><p>Conducted face-to-face interviews, wrote news articles, which received positive audience responses</p>
-</li>
-</ul>
-<li><p>Founder and Editor in Chief, Say Ourselves, E-magazine, 12.2009-08.2011</p></li>
-<ul>
-<li><p>Created a monthly e-magazine about college life</p>
-</li>
-</ul>
-</ol>
-<h2>Work experience</h2>
-<ol>
-<li><p>Research Scientist, AI Research Institute, Hithink RoyalFlush, 06.2019-Present</p></li>
-<ul>
-<li><p>Research the newest machine learning algorithms and recommender system technology on stocks and hot news</p>
-</li>
-<li><p>Apply neural network models to drug-target interaction prediction and evaluate the performance</p>
-</li>
-<li><p>Publish papers and apply for relevant patents for the corporation</p>
-</li>
-<li><p>Give lessons on Artificial Intelligence and Recommender Systems to the staff</p>
-</li>
-</ul>
-<li><p>Research Assistant, Big Data Lab, Xiamen University, 09.2016-02.2019</p></li>
-<ul>
-<li><p>Instructed two undergraduate and three graduate students in scientific research</p>
-</li>
-<li><p>Tracked, studied, reproduced, and improved up-to-date machine learning methods</p>
-</li>
-<li><p>Published papers on machine learning and recommender systems</p>
-</li>
-</ul>
-<li><p>Software Engineer, Dragon SOFT, 07.2013-06.2014</p></li>
-<ul>
-<li><p>Developed an electronic target practice system for security guards’ shooting training</p>
-</li>
-<li><p>Recorded the track of users’ shooting behavior from sensors in a database</p>
-</li>
-<li><p>Built a model analyzing users&rsquo; shooting behavior concerning speed, acceleration and number of cylinders</p>
-</li>
-</ul>
-<li><p>Assistant Engineer, Gold Electronic, 03.2012-07.2012</p></li>
-<ul>
-<li><p>Cooperated with motor companies, such as Zotye and BYD, on battery management system development</p>
-</li>
-<li><p>Developed a testing and analytics platform for performance of a lithium battery with C# (real-time data)</p>
-</li>
-<li><p>Used CAN bus to collect working data of batteries and analyzed the data for balance power</p>
-</li>
-</ul>
-</ol>
-<p><br /> -->
-<!-- <a href="cv/cv.pdf">A brief cv</a>.</p> -->
-</td>
-</tr>
-</table>
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-wave-bg relative overflow-hidden border-b border-slate-200/80 dark:border-slate-800/80">
+      <!-- Subtle decorative acoustic waveform SVG -->
+      <svg class="pointer-events-none select-none absolute -right-12 top-6 w-[440px] h-[220px] opacity-[0.07] dark:opacity-[0.11] text-blue-700 dark:text-blue-400" viewBox="0 0 440 220" fill="none" aria-hidden="true">
+        <path d="M0 110 Q 25 40, 50 110 T 100 110 T 150 110 T 200 110 T 250 110 T 300 110 T 350 110 T 400 110 T 440 110" stroke="currentColor" stroke-width="2" />
+        <path d="M0 110 Q 30 15, 60 110 T 120 110 T 180 110 T 240 110 T 300 110 T 360 110 T 420 110" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" />
+        <path d="M0 110 Q 20 75, 40 110 T 80 110 T 120 110 T 160 110 T 200 110 T 240 110 T 280 110 T 320 110 T 360 110 T 400 110 T 440 110" stroke="#0D9488" stroke-width="1.5" />
+      </svg>
+
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16 relative">
+        <div class="flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-12">
+          <!-- Portrait -->
+          <div class="shrink-0 relative">
+            <div class="w-36 h-44 sm:w-44 sm:h-52 rounded-2xl overflow-hidden ring-1 ring-slate-200 dark:ring-slate-700 shadow-lg bg-slate-100 dark:bg-slate-800">
+              <img src="photo/bio.jpg" alt="Portrait of Dr. Yanze Xu" class="w-full h-full object-cover object-center" />
+            </div>
+            <div class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 whitespace-nowrap px-3 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-950/90 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-[11px] font-semibold shadow-sm flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              <span data-i18n="hero_badge">Ph.D. Awarded · Oct 2026</span>
+            </div>
+          </div>
+
+          <!-- Bio Header -->
+          <div class="flex-1 min-w-0">
+            <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-blue-700 dark:text-blue-400 mb-2">
+              <i data-lucide="audio-waveform" class="w-3.5 h-3.5"></i>
+              <span data-i18n="hero_kicker">Explainable AI · Speaker Recognition · Timbre Analysis</span>
+            </div>
+
+            <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight text-slate-900 dark:text-white leading-tight">
+              Dr. Yanze Xu <span class="text-slate-400 dark:text-slate-500 font-normal text-2xl sm:text-3xl ml-1">许延泽</span>
+            </h1>
+
+            <p data-i18n="hero_role" class="mt-2.5 text-base sm:text-lg font-medium text-slate-700 dark:text-slate-300">
+              Ph.D. Alumnus, Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey
+            </p>
+
+            <p data-i18n="hero_pitch" class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">
+              My research focuses on bridging speech AI and human experts — enabling them to understand and assist one another. Under this overarching vision, I explore both paralinguistic phenomena in voice and Explainable AI (XAI) for speech neural networks.
+            </p>
+
+            <!-- Action Links -->
+            <div class="mt-6 flex flex-wrap items-center gap-2.5">
+              <a href="https://scholar.google.com/citations?user=pbWd-_oAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-sm font-medium hover:bg-blue-700 dark:hover:bg-blue-100 transition-colors shadow-sm">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                <span>Google Scholar</span>
+              </a>
+              <a href="https://github.com/hackerpeter1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium hover:border-blue-400 dark:hover:border-blue-500 hover:text-blue-700 dark:hover:text-blue-300 transition-colors">
+                <i data-lucide="github" class="w-4 h-4"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="https://orcid.org/0000-0001-9736-5548" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium hover:border-emerald-400 dark:hover:border-emerald-500 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">
+                <i data-lucide="badge-check" class="w-4 h-4"></i>
+                <span>ORCID</span>
+              </a>
+              <a href="https://doi.org/10.15126/thesis.902241" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium hover:border-blue-400 dark:hover:border-blue-500 hover:text-blue-700 dark:hover:text-blue-300 transition-colors">
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                <span data-i18n="btn_thesis">Ph.D. Thesis</span>
+              </a>
+              <button type="button" class="copy-email-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800/80 text-blue-700 dark:text-blue-300 text-xs sm:text-sm font-medium hover:bg-blue-100 dark:hover:bg-blue-900/60 transition-colors">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+                <span>yanze.xu@outlook.com</span>
+                <i data-lucide="copy" class="w-3.5 h-3.5 opacity-70"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Snapshot Metrics Strip -->
+        <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+          <div class="rounded-xl bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="stat_degree_label">Degree</div>
+            <div class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">Ph.D. (Oct 2026)</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">University of Surrey</div>
+          </div>
+          <div class="rounded-xl bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="stat_pubs_label">Publications &amp; Thesis</div>
+            <div class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">8 Works</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="stat_pubs_sub">6 First-Author</div>
+          </div>
+          <div class="rounded-xl bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="stat_recent_label">2026 Research Output</div>
+            <div class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">4 Preprints</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="stat_recent_sub">XAI for Speaker Recognition</div>
+          </div>
+          <div class="rounded-xl bg-white/80 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 p-4">
+            <div class="text-xs font-medium text-slate-500 dark:text-slate-400" data-i18n="stat_open_label">Open Research</div>
+            <div class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">SVQTD &amp; XAI</div>
+            <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5" data-i18n="stat_open_sub">Datasets, Code, Methodology &amp; Thesis</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Dissertation Spotlight -->
+    <section id="about" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-4">
+          <h2 data-i18n="about_title" class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-white">About Me</h2>
+          <p data-i18n="about_p1" class="text-slate-600 dark:text-slate-300 leading-relaxed text-[15px]">
+            I hold a Ph.D. from the <strong class="font-medium text-slate-900 dark:text-white">Centre for Vision, Speech and Signal Processing (CVSSP)</strong> at the University of Surrey, UK (awarded October 2026), where I was co-supervised by
+            <a href="https://www.kcl.ac.uk/people/mark-plumbley" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Prof. Mark D. Plumbley</a>
+            (King's College London) and
+            <a href="https://www.surrey.ac.uk/people/wenwu-wang" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Prof. Wenwu Wang</a>
+            (University of Surrey).
+          </p>
+          <p data-i18n="about_p2" class="text-slate-600 dark:text-slate-300 leading-relaxed text-[15px]">
+            Prior to my doctoral studies, I received my B.S. in Software Engineering from <strong class="font-medium text-slate-900 dark:text-white">Sun Yat-sen University</strong> in 2020 (admitted as a music-talent student in 2016) and worked as a Research Assistant at <strong class="font-medium text-slate-900 dark:text-white">Duke Kunshan University</strong> with Prof. Ming Li, exploring <strong class="font-medium text-slate-900 dark:text-white">paralinguistic singing attribute recognition</strong>.
+          </p>
+        </div>
+
+        <!-- Ph.D. Dissertation Spotlight Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-blue-950 dark:from-slate-900 dark:to-slate-800 text-white p-6 shadow-md border border-slate-800">
+            <div class="flex items-center justify-between gap-2 text-xs font-mono text-blue-300 mb-3">
+              <span class="inline-flex items-center gap-1.5">
+                <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                <span data-i18n="thesis_kicker">PH.D. DISSERTATION</span>
+              </span>
+              <span class="px-2 py-0.5 rounded bg-white/10 text-blue-100">Oct 2026</span>
+            </div>
+            <h3 class="font-serif text-xl font-medium leading-snug text-white">
+              Towards Explainable Speaker Recognition Neural Networks
+            </h3>
+            <p data-i18n="thesis_desc" class="mt-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Investigates two foundational XAI questions for neural speaker recognition: how networks hierarchically organise latent speaker embeddings (SLINK, HDBSCAN, HCCM) and how to rigorously evaluate attention maps (Modified RISE-eval).
+            </p>
+            <div class="mt-4 pt-4 border-t border-white/10 flex flex-wrap gap-2">
+              <a href="https://doi.org/10.15126/thesis.902241" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white text-slate-900 text-xs font-semibold hover:bg-blue-50 transition-colors">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                <span>DOI: 10.15126/thesis.902241</span>
+              </a>
+              <a href="https://www.surrey.ac.uk/events/20251114-towards-explainable-speaker-recognition-neural-networks" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 text-white text-xs font-medium hover:bg-white/20 transition-colors">
+                <i data-lucide="presentation" class="w-3.5 h-3.5"></i>
+                <span data-i18n="thesis_viva">Viva Presentation</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Pillars -->
+    <section id="research" class="border-y border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/30">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-8">
+          <div>
+            <h2 data-i18n="research_title" class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-white">My Research Directions</h2>
+            <p data-i18n="research_sub" class="mt-1 text-sm text-slate-500 dark:text-slate-400">Bridging speech AI and human experts through paralinguistic analysis and Explainable AI. Click any card to explore methodology and related papers.</p>
+          </div>
+        </div>
+
+        <div id="researchGrid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- Pillar 1 -->
+          <button type="button" data-research-id="latent" class="research-card text-left group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm hover:border-blue-400 dark:hover:border-blue-500 hover:shadow-md transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-blue-500/40">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-400 flex items-center justify-center">
+                  <i data-lucide="git-fork" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300" data-i18n="pillar1_count">4 Papers</span>
+              </div>
+              <h3 data-i18n="pillar1_title" class="font-semibold text-base text-slate-900 dark:text-white group-hover:text-blue-700 dark:group-hover:text-blue-400 transition-colors">Representation Geometry, Second-Order Grouping Patterns &amp; Generalisation Boundaries</h3>
+              <p data-i18n="pillar1_desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Uncovering second-order grouping patterns in network representations via SLINK and HDBSCAN, interpreting these patterns semantically via HCCM and L-score, and generalising these patterns to unseen utterances through HCNA.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">HCCM</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">HCNA</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">SLINK</span>
+              </div>
+            </div>
+            <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-blue-700 dark:text-blue-400">
+              <span data-i18n="card_explore">Deep Dive &amp; Related Papers</span>
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
+            </div>
+          </button>
+
+          <!-- Pillar 2 -->
+          <button type="button" data-research-id="attention" class="research-card text-left group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm hover:border-teal-400 dark:hover:border-teal-500 hover:shadow-md transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-teal-500/40">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-400 flex items-center justify-center">
+                  <i data-lucide="scan-eye" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300" data-i18n="pillar2_count">2 Papers</span>
+              </div>
+              <h3 data-i18n="pillar2_title" class="font-semibold text-base text-slate-900 dark:text-white group-hover:text-teal-700 dark:group-hover:text-teal-400 transition-colors">Attention Map Visualisation, Evaluation &amp; Analysis</h3>
+              <p data-i18n="pillar2_desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Visualising where speaker recognition neural networks attend via GradCAM and LayerCAM heatmaps, evaluating their faithfulness and quality with Modified RISE-eval, and analysing heatmap properties — especially class-discriminative capability.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">Modified RISE-eval</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">GradCAM</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">XAI</span>
+              </div>
+            </div>
+            <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-teal-700 dark:text-teal-400">
+              <span data-i18n="card_explore">Deep Dive &amp; Related Papers</span>
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
+            </div>
+          </button>
+
+          <!-- Pillar 3 -->
+          <button type="button" data-research-id="paralinguistic" class="research-card text-left group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm hover:border-amber-400 dark:hover:border-amber-500 hover:shadow-md transition-all flex flex-col justify-between focus:outline-none focus:ring-2 focus:ring-amber-500/40">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="w-10 h-10 rounded-xl bg-amber-50 dark:bg-amber-950/70 text-amber-700 dark:text-amber-400 flex items-center justify-center">
+                  <i data-lucide="music" class="w-5 h-5"></i>
+                </div>
+                <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300" data-i18n="pillar3_count">2 Papers</span>
+              </div>
+              <h3 data-i18n="pillar3_title" class="font-semibold text-base text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-400 transition-colors">Paralinguistic &amp; Timbre Analysis</h3>
+              <p data-i18n="pillar3_desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                Applying supervised machine learning to describe classical tenor solo singing voices for vocal pedagogy (SVQTD), alongside speech escalation level detection via acoustic-lexical fusion.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">Timbre</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">SVQTD</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-mono">Paralinguistics</span>
+              </div>
+            </div>
+            <div class="mt-5 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium text-amber-700 dark:text-amber-400">
+              <span data-i18n="card_explore">Deep Dive &amp; Related Papers</span>
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform"></i>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 data-i18n="pubs_title" class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-white">Publications</h2>
+          <p class="mt-1 text-sm text-slate-500 dark:text-slate-400">
+            <span data-i18n="pubs_sub">Complete list synced with</span>
+            <a href="https://scholar.google.com/citations?user=pbWd-_oAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Google Scholar</a>.
+          </p>
+        </div>
+
+        <!-- Search input -->
+        <div class="relative w-full sm:w-64">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="pubSearch" type="text" placeholder="Filter by title, method, year..." class="w-full pl-9 pr-8 py-2 rounded-xl text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:border-blue-500 transition-colors" />
+          <button id="clearSearchBtn" type="button" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200" aria-label="Clear search">
+            <i data-lucide="x" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <div id="filterBar" class="flex flex-wrap gap-2" role="tablist" aria-label="Publication filters">
+          <button type="button" data-filter="all" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-slate-900 text-white dark:bg-white dark:text-slate-900">
+            <span data-i18n="filter_all">All</span> <span class="opacity-70 ml-0.5">(8)</span>
+          </button>
+          <button type="button" data-filter="xai" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-slate-400">
+            <span data-i18n="filter_xai">Explainable AI</span> <span class="opacity-70 ml-0.5">(5)</span>
+          </button>
+          <button type="button" data-filter="speech" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-slate-400">
+            <span data-i18n="filter_speech">Speech &amp; Singing</span> <span class="opacity-70 ml-0.5">(3)</span>
+          </button>
+          <button type="button" data-filter="first-author" class="filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-slate-400">
+            <span data-i18n="filter_first">First-Author</span> <span class="opacity-70 ml-0.5">(6)</span>
+          </button>
+        </div>
+        <div id="pubCountStatus" class="text-xs text-slate-500 dark:text-slate-400 font-mono">Showing 8 of 8</div>
+      </div>
+
+      <!-- Publications List Container -->
+      <div id="pubList" class="space-y-4"></div>
+
+      <!-- Empty State -->
+      <div id="pubEmpty" class="hidden rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center">
+        <p class="text-sm text-slate-500 dark:text-slate-400" data-i18n="pub_empty">No publications match your current filter.</p>
+        <button id="resetFiltersBtn" type="button" class="mt-3 px-4 py-1.5 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-medium hover:opacity-90 transition-opacity" data-i18n="pub_reset">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- Education & Research Experience -->
+    <section id="education" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-white/60 dark:bg-slate-900/30">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+        <h2 data-i18n="edu_title" class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-white mb-8">Education &amp; Experience</h2>
+
+        <div class="relative pl-6 sm:pl-8 border-l-2 border-slate-200 dark:border-slate-800 space-y-8">
+          <!-- Surrey PhD -->
+          <div class="relative">
+            <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-blue-700 dark:bg-blue-500 ring-4 ring-[#FAFAF9] dark:ring-slate-950"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <h3 class="font-semibold text-base sm:text-lg text-slate-900 dark:text-white" data-i18n="edu_phd_title">Ph.D., Vision, Speech and Signal Processing (CVSSP)</h3>
+              <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 w-fit">2022 – Oct 2026</span>
+            </div>
+            <div class="text-sm font-medium text-slate-700 dark:text-slate-300 mt-0.5">University of Surrey · Guildford, UK</div>
+            <p data-i18n="edu_phd_desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Dissertation: <a href="https://doi.org/10.15126/thesis.902241" target="_blank" rel="noopener noreferrer" class="italic text-blue-700 dark:text-blue-400 hover:underline">Towards Explainable Speaker Recognition Neural Networks</a>. Co-supervised by Prof. Mark D. Plumbley and Prof. Wenwu Wang.
+            </p>
+          </div>
+
+          <!-- DKU RA -->
+          <div class="relative">
+            <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-teal-600 dark:bg-teal-500 ring-4 ring-[#FAFAF9] dark:ring-slate-950"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <h3 class="font-semibold text-base sm:text-lg text-slate-900 dark:text-white" data-i18n="edu_ra_title">Research Assistant</h3>
+              <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 w-fit">2020 – 2022</span>
+            </div>
+            <div class="text-sm font-medium text-slate-700 dark:text-slate-300 mt-0.5">Duke Kunshan University · Kunshan, China</div>
+            <p data-i18n="edu_ra_desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Developed paralinguistic singing attribute recognition systems for classical tenor vocal pedagogy (<a href="https://yanzexu.xyz/SVQTD/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline">SVQTD</a>) and collaborated on speech escalation detection and dual-channel target speaker separation with Prof. Ming Li.
+            </p>
+          </div>
+
+          <!-- SYSU BS -->
+          <div class="relative">
+            <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3.5 h-3.5 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-[#FAFAF9] dark:ring-slate-950"></span>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+              <h3 class="font-semibold text-base sm:text-lg text-slate-900 dark:text-white" data-i18n="edu_bs_title">B.S. in Software Engineering</h3>
+              <span class="text-xs font-mono px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 w-fit">2016 – 2020</span>
+            </div>
+            <div class="text-sm font-medium text-slate-700 dark:text-slate-300 mt-0.5">Sun Yat-sen University · Guangzhou, China</div>
+            <p data-i18n="edu_bs_desc" class="mt-2 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Admitted as a music-talent student in 2016, combining formal vocal/musical training with software engineering and machine learning.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="border-t border-slate-200/80 dark:border-slate-800/80 bg-[#FAFAF9] dark:bg-slate-950">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm">
+          <div>
+            <h2 data-i18n="contact_title" class="font-serif text-2xl font-semibold text-slate-900 dark:text-white">Get in Touch</h2>
+            <p data-i18n="contact_desc" class="mt-1.5 text-sm text-slate-600 dark:text-slate-400 max-w-xl">
+              Open to research collaborations, academic exchanges, and opportunities in Explainable AI, speech &amp; audio processing, and machine learning.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+            <a href="mailto:yanze.xu@outlook.com" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-700 text-white text-sm font-medium hover:bg-blue-800 transition-colors shadow-sm">
+              <i data-lucide="send" class="w-4 h-4"></i>
+              <span data-i18n="contact_email_btn">Email Me</span>
+            </a>
+            <button type="button" class="copy-email-btn inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-medium hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+              <i data-lucide="copy" class="w-4 h-4"></i>
+              <span data-i18n="contact_copy_btn">Copy Address</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+          <p>© 2026 Dr. Yanze Xu (许延泽) · <a href="https://yanzexu.xyz" target="_blank" rel="noopener noreferrer" class="hover:text-slate-800 dark:hover:text-slate-200">yanzexu.xyz</a></p>
+          <div class="flex items-center gap-4">
+            <a href="https://scholar.google.com/citations?user=pbWd-_oAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="hover:text-slate-800 dark:hover:text-slate-200">Google Scholar</a>
+            <a href="https://orcid.org/0000-0001-9736-5548" target="_blank" rel="noopener noreferrer" class="hover:text-slate-800 dark:hover:text-slate-200">ORCID</a>
+            <a href="https://github.com/hackerpeter1" target="_blank" rel="noopener noreferrer" class="hover:text-slate-800 dark:hover:text-slate-200">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Research Direction Detail Modal (Expandable / Minimizable) -->
+  <div id="researchModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/65 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="researchModalTitle">
+    <div id="researchModalPanel" class="w-full max-w-4xl max-h-[90vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden transition-all duration-200">
+      <!-- Modal Header -->
+      <div class="px-5 sm:px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3 shrink-0 bg-slate-50/70 dark:bg-slate-900">
+        <div class="flex items-center gap-3 min-w-0">
+          <div id="researchModalIconWrap" class="w-9 h-9 rounded-xl bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-400 flex items-center justify-center shrink-0">
+            <i data-lucide="git-fork" class="w-4 h-4"></i>
+          </div>
+          <div class="min-w-0">
+            <div id="researchModalKicker" class="text-[11px] font-mono uppercase tracking-wider text-blue-700 dark:text-blue-400">Research Direction</div>
+            <h3 id="researchModalTitle" class="font-serif text-lg sm:text-xl font-semibold text-slate-900 dark:text-white truncate"></h3>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="toggleSizeResearchModal" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Toggle compact / full view">
+            <i data-lucide="minimize-2" id="researchSizeIcon" class="w-3.5 h-3.5"></i>
+            <span id="researchSizeLabel" class="hidden sm:inline">Compact</span>
+          </button>
+          <button id="minimizeResearchModal" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Minimize to floating bar">
+            <i data-lucide="minus" class="w-3.5 h-3.5"></i>
+            <span class="hidden sm:inline" data-i18n="modal_minimize">Minimize</span>
+          </button>
+          <button id="closeResearchModal" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Close research detail">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Modal Scrollable Body -->
+      <div id="researchModalBody" class="p-5 sm:p-6 overflow-y-auto space-y-6"></div>
+    </div>
+  </div>
+
+  <!-- Minimized Research Floating Bar -->
+  <div id="researchMiniBar" class="hidden fixed bottom-5 left-5 z-50 max-w-xs sm:max-w-sm rounded-2xl bg-slate-900 dark:bg-slate-800 text-white border border-slate-700 shadow-2xl px-4 py-3 flex items-center gap-3">
+    <div class="min-w-0 flex-1">
+      <div class="text-[10px] font-mono uppercase tracking-wider text-blue-300" data-i18n="mini_kicker">Research Direction</div>
+      <div id="researchMiniTitle" class="text-xs sm:text-sm font-semibold truncate"></div>
+    </div>
+    <button id="restoreResearchModal" type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium transition-colors shrink-0">
+      <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+      <span data-i18n="modal_restore">Expand</span>
+    </button>
+    <button id="dismissResearchMini" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-700 transition-colors shrink-0" aria-label="Close minimized window">
+      <i data-lucide="x" class="w-3.5 h-3.5"></i>
+    </button>
+  </div>
+
+  <!-- BibTeX Modal -->
+  <div id="bibtexModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="bibtexModalTitle">
+    <div class="w-full max-w-xl rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2 min-w-0">
+          <i data-lucide="quote" class="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0"></i>
+          <h3 id="bibtexModalTitle" class="font-semibold text-sm text-slate-900 dark:text-white truncate">BibTeX Citation</h3>
+        </div>
+        <button id="closeBibtexModal" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Close modal">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-5">
+        <pre id="bibtexCode" class="p-4 rounded-xl bg-slate-950 text-slate-100 text-xs font-mono overflow-x-auto leading-relaxed whitespace-pre-wrap break-words"></pre>
+        <div class="mt-4 flex justify-end gap-2">
+          <button id="copyBibtexBtn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-700 text-white text-xs font-medium hover:bg-blue-800 transition-colors">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span data-i18n="bibtex_copy">Copy BibTeX</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs sm:text-sm font-medium shadow-lg flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-emerald-600"></i>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <script>
+    const PUBLICATIONS = [
+      {
+        id: 'pub-2026-second-order',
+        title: 'Exploring Second-Order Pattern Recognition in Speaker Recognition',
+        authors: ['Yanze Xu', 'Wenwu Wang', 'Mark D. Plumbley'],
+        venue: 'arXiv preprint arXiv:2609.11182',
+        date: 'Sep 2026',
+        year: 2026,
+        category: 'xai',
+        firstAuthor: true,
+        highlight: true,
+        isNew: true,
+        tags: ['Explainable AI', 'Second-Order Patterns', 'HCNA', 'HCCM'],
+        summary: 'Defines second-order pattern recognition for speaker recognition networks and introduces Hierarchical Cluster Navigation and Assignment (HCNA) with gradient-cost extrapolation.',
+        abstract: 'In traditional pattern recognition tasks, neural networks are trained to recognise human-defined patterns in model inputs. This work introduces second-order patterns — latent patterns characterising how a speaker recognition network organises known utterances — discovered via hierarchical clustering (SLINK) and interpreted with Hierarchical Cluster-Class Matching (HCCM). To recognise which discovered patterns apply to unseen utterances, we design Hierarchical Cluster Navigation and Assignment (HCNA) using cluster extrapolation spaces, substantially improving path completeness and atomic semantic recall.',
+        links: [
+          { label: 'arXiv', url: 'https://arxiv.org/abs/2609.11182', icon: 'file-text' },
+          { label: 'PDF', url: 'https://arxiv.org/pdf/2609.11182', icon: 'download' }
+        ],
+        bibtex: `@article{xu2026exploring,\n  title={Exploring Second-Order Pattern Recognition in Speaker Recognition},\n  author={Xu, Yanze and Wang, Wenwu and Plumbley, Mark D.},\n  journal={arXiv preprint arXiv:2609.11182},\n  year={2026}\n}`
+      },
+      {
+        id: 'pub-2026-hierarchical',
+        title: 'Interpreting Hierarchical Organisation of Speaker Embeddings',
+        authors: ['Yanze Xu', 'Wenwu Wang', 'Mark D. Plumbley'],
+        venue: 'arXiv preprint arXiv:2609.15203',
+        date: 'Sep 2026',
+        year: 2026,
+        category: 'xai',
+        firstAuthor: true,
+        highlight: true,
+        isNew: true,
+        tags: ['Speaker Embeddings', 'SLINK', 'HCCM', 'L-score'],
+        summary: 'Proposes Hierarchical Cluster-Class Matching (HCCM) and the L-score metric to interpret hierarchical speaker embedding clusters using individual and conjunctive semantic classes.',
+        abstract: 'This work explains and interprets the organisation of speaker embeddings from an Explainable AI perspective. Using Single-Linkage Clustering (SLINK), we analyse how speaker embeddings naturally form hierarchical clusters and propose Hierarchical Cluster-Class Matching (HCCM) together with the diagnosable L-score metric. Results show that discovered hierarchical clusters align closely with semantic classes related to speaker identity, gender, nationality, and their conjunctions (e.g. UK & male).',
+        links: [
+          { label: 'arXiv', url: 'https://arxiv.org/abs/2609.15203', icon: 'file-text' },
+          { label: 'PDF', url: 'https://arxiv.org/pdf/2609.15203', icon: 'download' }
+        ],
+        bibtex: `@article{xu2026interpreting,\n  title={Interpreting Hierarchical Organisation of Speaker Embeddings},\n  author={Xu, Yanze and Wang, Wenwu and Plumbley, Mark D.},\n  journal={arXiv preprint arXiv:2609.15203},\n  year={2026}\n}`
+      },
+      {
+        id: 'pub-2026-attention',
+        title: 'Explainable AI in Speaker Recognition — Attention Map Visualisation and Evaluation',
+        authors: ['Yanze Xu', 'Mark D. Plumbley', 'Wenwu Wang'],
+        venue: 'arXiv preprint arXiv:2606.22901',
+        date: 'Jun 2026',
+        year: 2026,
+        category: 'xai',
+        firstAuthor: true,
+        highlight: true,
+        isNew: false,
+        tags: ['Attention Maps', 'GradCAM', 'LayerCAM', 'Modified RISE-eval'],
+        summary: 'Reviews attention map evaluation for speaker recognition CNNs and proposes Modified RISE-eval to faithfully assess GradCAM and LayerCAM visualisations.',
+        abstract: 'Class activation map (CAM)-based methods are widely used to visualise which time-frequency regions a speaker recognition neural network attends to, yet evaluating these attention maps remains underexplored. This paper systematically reviews existing attention map evaluation algorithms, identifies key shortcomings, and proposes Modified Randomised Input Sampling for Explanation - Evaluation (Modified RISE-eval) to quantitatively and qualitatively evaluate GradCAM and LayerCAM on speaker recognition networks.',
+        links: [
+          { label: 'arXiv', url: 'https://arxiv.org/abs/2606.22901', icon: 'file-text' },
+          { label: 'PDF', url: 'https://arxiv.org/pdf/2606.22901', icon: 'download' }
+        ],
+        bibtex: `@article{xu2026attention,\n  title={Explainable AI in Speaker Recognition -- Attention Map Visualisation and Evaluation},\n  author={Xu, Yanze and Plumbley, Mark D. and Wang, Wenwu},\n  journal={arXiv preprint arXiv:2606.22901},\n  year={2026}\n}`
+      },
+      {
+        id: 'pub-2026-latent',
+        title: 'Explainable AI in Speaker Recognition — Making Latent Representations Understandable',
+        authors: ['Yanze Xu', 'Wenwu Wang', 'Mark D. Plumbley'],
+        venue: 'arXiv preprint arXiv:2604.23354',
+        date: 'Apr 2026',
+        year: 2026,
+        category: 'xai',
+        firstAuthor: true,
+        highlight: true,
+        isNew: false,
+        tags: ['Latent Space', 'HDBSCAN', 'SLINK', 'XAI'],
+        summary: 'Moves beyond flat clustering to uncover hierarchical clustering phenomena in speaker recognition latent spaces using SLINK, HDBSCAN, and HCCM.',
+        abstract: 'Unlike prior studies that rely on flat clustering (e.g. K-means) to inspect neural representations, this work applies Single-Linkage Clustering (SLINK) and HDBSCAN to uncover hierarchical clustering phenomena within the latent representation space of a speaker recognition network, and introduces Hierarchical Cluster-Class Matching (HCCM) to semantically interpret the resulting hierarchy.',
+        links: [
+          { label: 'arXiv', url: 'https://arxiv.org/abs/2604.23354', icon: 'file-text' },
+          { label: 'PDF', url: 'https://arxiv.org/pdf/2604.23354', icon: 'download' }
+        ],
+        bibtex: `@article{xu2026latent,\n  title={Explainable AI in Speaker Recognition -- Making Latent Representations Understandable},\n  author={Xu, Yanze and Wang, Wenwu and Plumbley, Mark D.},\n  journal={arXiv preprint arXiv:2604.23354},\n  year={2026}\n}`
+      },
+      {
+        id: 'pub-2026-thesis',
+        title: 'Towards Explainable Speaker Recognition Neural Networks',
+        authors: ['Yanze Xu'],
+        venue: 'Ph.D. Dissertation, University of Surrey',
+        date: 'Oct 2026 (Viva Nov 2025)',
+        year: 2026,
+        category: 'xai',
+        firstAuthor: true,
+        highlight: true,
+        isNew: false,
+        tags: ['Ph.D. Thesis', 'CVSSP', 'University of Surrey'],
+        summary: 'Doctoral dissertation unifying hierarchical representation organisation analysis (SLINK, HDBSCAN, HCCM) and attention mechanism evaluation (Modified RISE-eval).',
+        abstract: 'Submitted for the degree of Doctor of Philosophy at the Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey. The thesis investigates two central XAI questions for speaker recognition neural networks: (1) how a trained network organises diverse voice representations into hierarchical semantic structures, and (2) what acoustic information the network selectively processes during decision-making.',
+        links: [
+          { label: 'DOI / Thesis', url: 'https://doi.org/10.15126/thesis.902241', icon: 'book-open' },
+          { label: 'Viva Event', url: 'https://www.surrey.ac.uk/events/20251114-towards-explainable-speaker-recognition-neural-networks', icon: 'presentation' }
+        ],
+        bibtex: `@phdthesis{xu2026towards,\n  title={Towards Explainable Speaker Recognition Neural Networks},\n  author={Xu, Yanze},\n  school={University of Surrey},\n  year={2026},\n  doi={10.15126/thesis.902241}\n}`
+      },
+      {
+        id: 'pub-2022-singing',
+        title: 'Paralinguistic singing attribute recognition using supervised machine learning for describing the classical tenor solo singing voice in vocal pedagogy',
+        authors: ['Yanze Xu', 'Wenwu Wang', 'H. Cui', 'M. Xu', 'Ming Li'],
+        venue: 'EURASIP Journal on Audio, Speech, and Music Processing, 2022(1), pp. 1–16',
+        date: '2022',
+        year: 2022,
+        category: 'speech',
+        firstAuthor: true,
+        highlight: true,
+        isNew: false,
+        tags: ['Journal', 'Timbre Analysis', 'Vocal Pedagogy', 'SVQTD'],
+        summary: 'Supervised machine learning framework and open dataset (SVQTD) for automatically describing paralinguistic timbre attributes in classical tenor solo singing.',
+        abstract: 'Introduces a supervised machine learning framework for paralinguistic singing attribute recognition tailored to classical tenor solo vocal pedagogy, together with open-source code and the SVQTD project resources for automated timbre description.',
+        links: [
+          { label: 'Paper', url: 'https://asmp-eurasipjournals.springeropen.com/articles/10.1186/s13636-022-00240-z', icon: 'file-text' },
+          { label: 'Code', url: 'https://github.com/hackerpeter1/SVQTD', icon: 'code-2' },
+          { label: 'Project Page', url: 'https://yanzexu.xyz/SVQTD/', icon: 'globe' }
+        ],
+        bibtex: `@article{xu2022paralinguistic,\n  title={Paralinguistic singing attribute recognition using supervised machine learning for describing the classical tenor solo singing voice in vocal pedagogy},\n  author={Xu, Yanze and Wang, Wenwu and Cui, H. and Xu, M. and Li, Ming},\n  journal={EURASIP Journal on Audio, Speech, and Music Processing},\n  volume={2022},\n  number={1},\n  pages={1--16},\n  year={2022},\n  doi={10.1186/s13636-022-00240-z}\n}`
+      },
+      {
+        id: 'pub-2021-separation',
+        title: 'Lightweight Dual-channel Target Speaker Separation for Mobile Voice Communication',
+        authors: ['Yuanyuan Bao', 'Yanze Xu', 'Na Xu', 'Wenjing Yang', 'Hongfeng Li', 'Shicong Li', 'Yongtao Jia', 'Fei Xiang', 'Jincheng He', 'Ming Li'],
+        venue: 'arXiv preprint arXiv:2106.02934',
+        date: 'Jun 2021',
+        year: 2021,
+        category: 'speech',
+        firstAuthor: false,
+        highlight: false,
+        isNew: false,
+        tags: ['Speaker Separation', 'LibriPhone', 'LSTM-Former'],
+        summary: 'Presents the LibriPhone dual-channel mobile dataset and a lightweight time-frequency LSTM-Former model achieving 25% relative improvement over single-channel baselines.',
+        abstract: 'Addresses target speaker separation (TSS) under mobile computational constraints by constructing the LibriPhone dual-channel dataset recorded via dual built-in mobile microphones and proposing a lightweight LSTM-Former model trained with SI-SNR loss.',
+        links: [
+          { label: 'arXiv', url: 'https://arxiv.org/abs/2106.02934', icon: 'file-text' },
+          { label: 'PDF', url: 'https://arxiv.org/pdf/2106.02934', icon: 'download' }
+        ],
+        bibtex: `@article{bao2021lightweight,\n  title={Lightweight Dual-channel Target Speaker Separation for Mobile Voice Communication},\n  author={Bao, Yuanyuan and Xu, Yanze and Xu, Na and Yang, Wenjing and Li, Hongfeng and Li, Shicong and Jia, Yongtao and Xiang, Fei and He, Jincheng and Li, Ming},\n  journal={arXiv preprint arXiv:2106.02934},\n  year={2021}\n}`
+      },
+      {
+        id: 'pub-2021-escalation',
+        title: 'Detecting Escalation Level from Speech with Transfer Learning and Acoustic-Lexical Information Fusion',
+        authors: ['Ziang Zhou', 'Yanze Xu', 'Ming Li'],
+        venue: 'arXiv preprint arXiv:2104.06004',
+        date: 'Apr 2021',
+        year: 2021,
+        category: 'speech',
+        firstAuthor: false,
+        highlight: false,
+        isNew: false,
+        tags: ['Paralinguistics', 'Transfer Learning', 'Multimodal Fusion'],
+        summary: 'Combines transfer learning with acoustic-lexical information fusion to detect conflict escalation levels directly from speech.',
+        abstract: 'Explores speech-based escalation level detection using transfer learning and acoustic-lexical information fusion to identify conflict intensity in spoken customer service interactions.',
+        links: [
+          { label: 'arXiv', url: 'https://arxiv.org/abs/2104.06004', icon: 'file-text' },
+          { label: 'PDF', url: 'https://arxiv.org/pdf/2104.06004', icon: 'download' }
+        ],
+        bibtex: `@article{zhou2021detecting,\n  title={Detecting Escalation Level from Speech with Transfer Learning and Acoustic-Lexical Information Fusion},\n  author={Zhou, Ziang and Xu, Yanze and Li, Ming},\n  journal={arXiv preprint arXiv:2104.06004},\n  year={2021}\n}`
+      }
+    ];
+
+    const I18N = {
+      en: {
+        nav_about: 'About',
+        nav_research: 'Research',
+        nav_publications: 'Publications',
+        nav_education: 'Background',
+        nav_contact: 'Contact',
+        hero_badge: 'Ph.D. Awarded · Oct 2026',
+        hero_kicker: 'Explainable AI · Speaker Recognition · Timbre Analysis',
+        hero_role: 'Ph.D. Alumnus, Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey',
+        hero_pitch: 'My research focuses on bridging speech AI and human experts — enabling them to understand and assist one another. Under this overarching vision, I explore both paralinguistic phenomena in voice and Explainable AI (XAI) for speech neural networks.',
+        btn_thesis: 'Ph.D. Thesis',
+        stat_degree_label: 'Degree',
+        stat_pubs_label: 'Publications & Thesis',
+        stat_pubs_sub: '6 First-Author',
+        stat_recent_label: '2026 Research Output',
+        stat_recent_sub: 'XAI for Speaker Recognition',
+        stat_open_label: 'Open Research',
+        stat_open_sub: 'Datasets, Code, Methodology & Thesis',
+        about_title: 'About Me',
+        about_p1: 'I hold a Ph.D. from the <strong class="font-medium text-slate-900 dark:text-white">Centre for Vision, Speech and Signal Processing (CVSSP)</strong> at the University of Surrey, UK (awarded October 2026), where I was co-supervised by <a href="https://www.kcl.ac.uk/people/mark-plumbley" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Prof. Mark D. Plumbley</a> (King\'s College London) and <a href="https://www.surrey.ac.uk/people/wenwu-wang" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Prof. Wenwu Wang</a> (University of Surrey).',
+        about_p2: 'Prior to my doctoral studies, I received my B.S. in Software Engineering from <strong class="font-medium text-slate-900 dark:text-white">Sun Yat-sen University</strong> in 2020 (admitted as a music-talent student in 2016) and worked as a Research Assistant at <strong class="font-medium text-slate-900 dark:text-white">Duke Kunshan University</strong> with Prof. Ming Li, exploring <strong class="font-medium text-slate-900 dark:text-white">paralinguistic singing attribute recognition</strong>.',
+        thesis_kicker: 'PH.D. DISSERTATION',
+        thesis_desc: 'Investigates two foundational XAI questions for neural speaker recognition: how networks hierarchically organise latent speaker embeddings (SLINK, HDBSCAN, HCCM) and how to rigorously evaluate attention maps (Modified RISE-eval).',
+        thesis_viva: 'Viva Presentation',
+        research_title: 'My Research Directions',
+        research_sub: 'Bridging speech AI and human experts through paralinguistic analysis and Explainable AI. Click any card to explore methodology and related papers.',
+        pillar1_count: '4 Papers',
+        pillar2_count: '2 Papers',
+        pillar3_count: '2 Papers',
+        card_explore: 'Deep Dive & Related Papers',
+        modal_minimize: 'Minimize',
+        modal_restore: 'Expand',
+        mini_kicker: 'Research Direction',
+        pillar1_title: 'Representation Geometry, Second-Order Grouping Patterns & Generalisation Boundaries',
+        pillar1_desc: 'Uncovering second-order grouping patterns in network representations via SLINK and HDBSCAN, interpreting these patterns semantically via HCCM and L-score, and generalising these patterns to unseen utterances through HCNA.',
+        pillar2_title: 'Attention Map Visualisation, Evaluation & Analysis',
+        pillar2_desc: 'Visualising where speaker recognition neural networks attend via GradCAM and LayerCAM heatmaps, evaluating their faithfulness and quality with Modified RISE-eval, and analysing heatmap properties — especially class-discriminative capability.',
+        pillar3_title: 'Paralinguistic & Timbre Analysis',
+        pillar3_desc: 'Applying supervised machine learning to describe classical tenor solo singing voices for vocal pedagogy (SVQTD), alongside speech escalation level detection via acoustic-lexical fusion.',
+        pubs_title: 'Publications',
+        pubs_sub: 'Complete list synced with',
+        filter_all: 'All',
+        filter_xai: 'Explainable AI',
+        filter_speech: 'Speech & Singing',
+        filter_first: 'First-Author',
+        pub_empty: 'No publications match your current filter.',
+        pub_reset: 'Reset Filters',
+        edu_title: 'Education & Experience',
+        edu_phd_title: 'Ph.D., Vision, Speech and Signal Processing (CVSSP)',
+        edu_phd_desc: 'Dissertation: <a href="https://doi.org/10.15126/thesis.902241" target="_blank" rel="noopener noreferrer" class="italic text-blue-700 dark:text-blue-400 hover:underline">Towards Explainable Speaker Recognition Neural Networks</a>. Co-supervised by Prof. Mark D. Plumbley and Prof. Wenwu Wang.',
+        edu_ra_title: 'Research Assistant',
+        edu_ra_desc: 'Developed paralinguistic singing attribute recognition systems for classical tenor vocal pedagogy (<a href="https://yanzexu.xyz/SVQTD/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline">SVQTD</a>) and collaborated on speech escalation detection and dual-channel target speaker separation with Prof. Ming Li.',
+        edu_bs_title: 'B.S. in Software Engineering',
+        edu_bs_desc: 'Admitted as a music-talent student in 2016, combining formal vocal/musical training with software engineering and machine learning.',
+        contact_title: 'Get in Touch',
+        contact_desc: 'Open to research collaborations, academic exchanges, and opportunities in Explainable AI, speech & audio processing, and machine learning.',
+        contact_email_btn: 'Email Me',
+        contact_copy_btn: 'Copy Address',
+        bibtex_copy: 'Copy BibTeX',
+        search_placeholder: 'Filter by title, method, year...'
+      },
+      zh: {
+        nav_about: '个人简介',
+        nav_research: '研究方向',
+        nav_publications: '学术论文',
+        nav_education: '教育与经历',
+        nav_contact: '联系方式',
+        hero_badge: '博士已毕业 · 2026年10月获学位',
+        hero_kicker: '可解释人工智能 · 说话人识别 · 音色分析',
+        hero_role: '英国萨里大学（University of Surrey）CVSSP 博士毕业生',
+        hero_pitch: '我的研究聚焦于架起语音人工智能与人类专家之间的桥梁，让双方相互理解、彼此助力。在这一大方向下，我同时探索声音中的副语言现象（Paralinguistic Phenomena）以及面向语音神经网络的可解释人工智能（Explainable AI）。',
+        btn_thesis: '博士论文',
+        stat_degree_label: '学位',
+        stat_pubs_label: '论文与学位论文',
+        stat_pubs_sub: '6 篇第一作者',
+        stat_recent_label: '2026 年新成果',
+        stat_recent_sub: '说话人识别可解释性系列',
+        stat_open_label: '开源与方法',
+        stat_open_sub: '数据集、代码、方法论与论文',
+        about_title: '个人简介',
+        about_p1: '我于 2026 年 10 月获得英国萨里大学（University of Surrey）<strong class="font-medium text-slate-900 dark:text-white">视觉、语音与信号处理中心（CVSSP）</strong>博士学位，师从 <a href="https://www.kcl.ac.uk/people/mark-plumbley" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Mark D. Plumbley 教授</a>（伦敦国王学院）与 <a href="https://www.surrey.ac.uk/people/wenwu-wang" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline font-medium">Wenwu Wang 教授</a>（萨里大学）。',
+        about_p2: '此前，我于 2020 年获得<strong class="font-medium text-slate-900 dark:text-white">中山大学</strong>软件工程学士学位（2016 年以音乐特长生入学），随后在<strong class="font-medium text-slate-900 dark:text-white">昆山杜克大学</strong>李明教授课题组担任研究助理，探索<strong class="font-medium text-slate-900 dark:text-white">副语言歌唱属性识别（Paralinguistic Singing Attribute Recognition）</strong>。',
+        thesis_kicker: '博士学位论文',
+        thesis_desc: '系统研究说话人识别神经网络的两大核心可解释性问题：网络如何将语音隐表征组织为层级语义结构（SLINK、HDBSCAN、HCCM），以及如何科学评估注意力热力图质量（Modified RISE-eval）。',
+        thesis_viva: '答辩公开报告',
+        research_title: '我的研究方向',
+        research_sub: '通过副语言现象分析与可解释人工智能，架起语音 AI 与人类专家之间的桥梁。点击任意卡片展开详细介绍与相关论文。',
+        pillar1_count: '4 篇相关论文',
+        pillar2_count: '2 篇相关论文',
+        pillar3_count: '2 篇相关论文',
+        card_explore: '查看详细介绍与相关论文',
+        modal_minimize: '缩小',
+        modal_restore: '放大展开',
+        mini_kicker: '研究方向窗口',
+        pillar1_title: '表征几何 & 二阶分组模式 & 泛化边界',
+        pillar1_desc: '通过 SLINK 与 HDBSCAN 发掘网络表征中的二阶分组模式，借助 HCCM 与 L-score 对这些模式进行语义解释，并通过 HCNA 将其泛化至未见语音。',
+        pillar2_title: '注意力图可视化 & 评估 & 分析',
+        pillar2_desc: '通过 GradCAM 与 LayerCAM 可视化网络注意力热力图以揭示模型关注区域，借助 Modified RISE-eval 评估热力图的忠实度与质量，并深入分析热力图的特性（尤其是类别区分能力）。',
+        pillar3_title: '副语言与歌唱音色分析',
+        pillar3_desc: '构建面向声乐教学的古典男高音副语言音色识别系统与数据集（SVQTD），并开展基于声学-文本融合的语音冲突升级检测研究。',
+        pubs_title: '学术论文与成果',
+        pubs_sub: '完整列表同步自',
+        filter_all: '全部',
+        filter_xai: '可解释 AI',
+        filter_speech: '语音与歌唱',
+        filter_first: '第一作者',
+        pub_empty: '没有符合当前筛选条件的论文。',
+        pub_reset: '重置筛选',
+        edu_title: '教育背景与科研经历',
+        edu_phd_title: '博士（Ph.D.），视觉、语音与信号处理中心（CVSSP）',
+        edu_phd_desc: '博士论文：<a href="https://doi.org/10.15126/thesis.902241" target="_blank" rel="noopener noreferrer" class="italic text-blue-700 dark:text-blue-400 hover:underline">Towards Explainable Speaker Recognition Neural Networks</a>。导师：Mark D. Plumbley 教授、Wenwu Wang 教授。',
+        edu_ra_title: '研究助理（Research Assistant）',
+        edu_ra_desc: '在昆山杜克大学李明教授团队开发面向声乐教学的歌唱音色属性识别系统（<a href="https://yanzexu.xyz/SVQTD/" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 hover:underline">SVQTD</a>），并合作开展语音冲突升级检测与双通道目标说话人分离研究。',
+        edu_bs_title: '软件工程学士（B.S.）',
+        edu_bs_desc: '2016 年以音乐特长生考入中山大学，将声乐与音乐素养同软件工程及机器学习研究相结合。',
+        contact_title: '联系与合作',
+        contact_desc: '欢迎就学术合作、科研交流，以及可解释人工智能、语音与音频处理相关机会与我联系。',
+        contact_email_btn: '发送邮件',
+        contact_copy_btn: '复制邮箱',
+        bibtex_copy: '复制 BibTeX',
+        search_placeholder: '按标题、方法、年份筛选...'
+      }
+    };
+
+    const RESEARCH_DIRECTIONS = {
+      latent: {
+        icon: 'git-fork',
+        accentClass: 'bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-400',
+        kickerClass: 'text-blue-700 dark:text-blue-400',
+        stepDotClass: 'bg-blue-600 dark:bg-blue-500',
+        en: {
+          kicker: 'Explainable AI · Representation Geometry & Generalisation',
+          title: 'Representation Geometry, Second-Order Grouping Patterns & Generalisation Boundaries',
+          overview: 'To help human experts understand how speaker recognition neural networks organise voices in latent space, this research moves beyond flat clustering to uncover second-order grouping patterns in network representations via SLINK and HDBSCAN, interprets these patterns semantically via HCCM and L-score, and generalises them to unseen utterances through HCNA and adaptive extrapolation spaces.',
+          bridgeNote: 'How it bridges Speech AI & Human Experts: Translates opaque geometric structures in high-dimensional speaker embeddings into human-readable semantic hierarchies (speaker identity, gender, nationality, and their conjunctions), enabling experts to audit and understand model reasoning.',
+          evolution: [
+            {
+              stage: '01',
+              period: 'Apr 2026 · arXiv:2604.23354',
+              title: 'Uncovering Hierarchical Representation Geometry',
+              desc: 'Moved beyond flat clustering (e.g. K-means) by applying SLINK and HDBSCAN to reveal natural hierarchical clustering phenomena in speaker recognition latent spaces, introducing initial semantic interpretation via HCCM.'
+            },
+            {
+              stage: '02',
+              period: 'Sep 2026 · arXiv:2609.15203',
+              title: 'Formalising Semantic Interpretation & Diagnosable Metrics',
+              desc: 'Framed speaker embedding organisation explicitly within XAI, formalising HCCM for individual and conjunctive semantic classes (e.g. UK & male) and introducing the L-score metric to diagnose imperfect cluster-class matches.'
+            },
+            {
+              stage: '03',
+              period: 'Sep 2026 · arXiv:2609.11182',
+              title: 'Second-Order Pattern Recognition & Generalisation Boundaries',
+              desc: 'Elevated discovered clusters into second-order grouping patterns and proposed recognising them on unseen utterances via HCNA with gradient-cost extrapolation spaces, raising path completeness from 11.68% to 34.19%.'
+            }
+          ],
+          methods: [
+            { name: 'SLINK & HDBSCAN', desc: 'Uncovers hierarchical second-order grouping patterns in network representations, revealing multi-level geometric structures beyond flat clustering.' },
+            { name: 'HCCM & L-score', desc: 'Hierarchical Cluster-Class Matching semantically interprets grouping patterns via individual and conjunctive classes (e.g., UK & male), quantified with the diagnosable L-score.' },
+            { name: 'HCNA & Extrapolation Space', desc: 'Hierarchical Cluster Navigation and Assignment estimates adaptive gradient-cost generalisation boundaries to assign discovered grouping patterns to unseen utterances.' }
+          ]
+        },
+        zh: {
+          kicker: '可解释人工智能 · 表征几何与泛化边界',
+          title: '表征几何 & 二阶分组模式 & 泛化边界',
+          overview: '为了让人类专家理解说话人识别神经网络在隐空间中的几何组织方式，该方向通过 SLINK 与 HDBSCAN 发掘网络表征中的二阶分组模式（Second-Order Grouping Patterns），借助 HCCM 与 L-score 对这些模式进行语义解释，并通过 HCNA 与自适应外推空间（泛化边界）将其泛化至未见语音。',
+          bridgeNote: '如何连接语音 AI 与人类专家：把高维说话人嵌入空间中难以直接观察的表征几何结构，转化为包含说话人身份、性别、国籍及复合语义的可读层级模式，帮助专家审计与理解模型决策。',
+          evolution: [
+            {
+              stage: '01',
+              period: '2026年4月 · arXiv:2604.23354',
+              title: '发掘隐空间的层级表征几何',
+              desc: '突破传统扁平聚类（如 K-means）局限，运用 SLINK 与 HDBSCAN 揭示说话人识别隐表征中天然存在的层级聚类现象，并初步引入 HCCM 进行语义解释。'
+            },
+            {
+              stage: '02',
+              period: '2026年9月 · arXiv:2609.15203',
+              title: '完善语义解释框架与可诊断指标',
+              desc: '将说话人嵌入组织分析系统纳入 XAI 框架，完善面向单一及组合语义类（如 UK & male）的 HCCM 匹配方法，并提出可诊断不完美匹配的 L-score 指标。'
+            },
+            {
+              stage: '03',
+              period: '2026年9月 · arXiv:2609.11182',
+              title: '二阶分组模式识别与泛化边界估计',
+              desc: '将层级簇抽象为“二阶分组模式”，提出面向未见语音的新任务，并设计结合梯度代价外推空间（泛化边界）的 HCNA 方法，将路径完整度从 11.68% 提升至 34.19%。'
+            }
+          ],
+          methods: [
+            { name: 'SLINK 与 HDBSCAN', desc: '突破传统扁平聚类局限，在网络表征空间中发掘具有层级几何结构的二阶分组模式。' },
+            { name: 'HCCM 与 L-score', desc: '提出层级簇-类别匹配算法（HCCM）与可诊断指标 L-score，用单一及组合语义类（如 UK & male）对分组模式进行语义解释。' },
+            { name: 'HCNA 与泛化边界（外推空间）', desc: '设计层级簇导航与归属方法（HCNA），利用基于梯度代价的自适应外推空间刻画泛化边界，将二阶分组模式推广至未见语音。' }
+          ]
+        },
+        paperIds: ['pub-2026-second-order', 'pub-2026-hierarchical', 'pub-2026-latent', 'pub-2026-thesis']
+      },
+      attention: {
+        icon: 'scan-eye',
+        accentClass: 'bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-400',
+        kickerClass: 'text-teal-700 dark:text-teal-400',
+        stepDotClass: 'bg-teal-600 dark:bg-teal-500',
+        en: {
+          kicker: 'Explainable AI · Attention Heatmaps',
+          title: 'Attention Map Visualisation, Evaluation & Analysis',
+          overview: 'Visualising a neural network\'s attention mechanism means generating heatmaps (via GradCAM and LayerCAM) that reveal which time-frequency regions the network attends to when making decisions. Beyond visualisation, this research rigorously evaluates the faithfulness and quality of those heatmaps using Modified RISE-eval, and analyses their intrinsic properties — especially their class-discriminative capability.',
+          bridgeNote: 'How it bridges Speech AI & Human Experts: Verifies that attention heatmaps shown to human experts faithfully reflect the neural network\'s actual decision-making cues and genuinely distinguish between target speaker classes.',
+          evolution: [
+            {
+              stage: '01',
+              period: 'Ph.D. Research · Viva Nov 2025',
+              title: 'Visualising Spectrogram Attention with CAM Methods',
+              desc: 'Applied GradCAM and LayerCAM across layers of speaker recognition CNNs (ResNet34) on concatenated two-speaker mel-spectrograms to observe which time-frequency regions drive classification.'
+            },
+            {
+              stage: '02',
+              period: 'Jun 2026 · arXiv:2606.22901',
+              title: 'Auditing & Redesigning Faithfulness Evaluation (Modified RISE-eval)',
+              desc: 'Systematically reviewed existing RISE-eval attention evaluation, identified key shortcomings, and proposed Modified RISE-eval to faithfully quantify heatmap quality.'
+            },
+            {
+              stage: '03',
+              period: 'Jun – Oct 2026 · Paper & Thesis',
+              title: 'Analysing Heatmap Properties & Class-Discriminative Capability',
+              desc: 'Combined controlled qualitative probes with quantitative characterisation to analyse how attention heatmaps behave across layers and how reliably they separate target speaker classes.'
+            }
+          ],
+          methods: [
+            { name: 'Attention Heatmap Visualisation (GradCAM & LayerCAM)', desc: 'Visualises network attention mechanisms as time-frequency heatmaps to highlight the exact spectrogram regions a speaker recognition CNN focuses on.' },
+            { name: 'Faithfulness & Quality Evaluation (Modified RISE-eval)', desc: 'Reviews shortcomings of prior sampling-based evaluation and introduces Modified RISE-eval to measure how faithfully and accurately heatmaps reflect true network attention.' },
+            { name: 'Heatmap Property & Class-Discriminative Analysis', desc: 'Systematically analyses what properties attention heatmaps exhibit across layers and models — with particular focus on their class-discriminative capability.' }
+          ]
+        },
+        zh: {
+          kicker: '可解释人工智能 · 注意力热力图',
+          title: '注意力图可视化 & 评估 & 分析',
+          overview: '可视化神经网络的注意力机制，即借助 GradCAM、LayerCAM 等方法生成热力图（Heatmap），直观呈现模型在决策时究竟关注了输入的哪些时频区域。在此基础上，该方向进一步通过 Modified RISE-eval 评估热力图反映真实注意力机制的忠实度（Faithfulness）与质量，并深入分析热力图的特性——特别是其类别区分能力（Class-Discriminative Capability）。',
+          bridgeNote: '如何连接语音 AI 与人类专家：确保呈现给语音与声学专家的注意力热力图不仅“看得见”，更具备经过验证的忠实度与类别区分能力，从而提供可靠的可解释依据。',
+          evolution: [
+            {
+              stage: '01',
+              period: '博士课题 · 2025年11月答辩',
+              title: '基于 CAM 的频谱注意力热力图可视化',
+              desc: '在 ResNet34 等说话人识别卷积网络上利用 GradCAM 与 LayerCAM 可视化拼接双说话人梅尔频谱，直观呈现不同网络层关注的时频区域。'
+            },
+            {
+              stage: '02',
+              period: '2026年6月 · arXiv:2606.22901',
+              title: '忠实度与质量评估（Modified RISE-eval）',
+              desc: '系统梳理现有 RISE-eval 评估算法的局限并提出改进版 Modified RISE-eval，实现对热力图反映真实注意力机制忠实性与质量的严谨评测。'
+            },
+            {
+              stage: '03',
+              period: '2026年6月–10月 · 论文与学位论文',
+              title: '热力图特性与类别区分能力深度分析',
+              desc: '结合受控定性实验与定量刻画方法，系统分析注意力热力图的跨层特性，重点揭示其在区分不同说话人类别时的表现与边界。'
+            }
+          ],
+          methods: [
+            { name: '注意力热力图可视化（GradCAM / LayerCAM）', desc: '利用 GradCAM 与 LayerCAM 将网络注意力机制可视化为热力图，揭示说话人识别神经网络重点关注的时频区域。' },
+            { name: '忠实度与质量评估（Modified RISE-eval）', desc: '针对现有评估方法的不足提出 Modified RISE-eval，定量评测注意力热力图可视化网络注意力机制的忠实性与质量。' },
+            { name: '热力图特性与类别区分能力分析', desc: '系统分析不同网络层与模型生成的注意力热力图具备哪些特性，重点考察其区分不同说话人类别的能力。' }
+          ]
+        },
+        paperIds: ['pub-2026-attention', 'pub-2026-thesis']
+      },
+      paralinguistic: {
+        icon: 'music',
+        accentClass: 'bg-amber-50 dark:bg-amber-950/70 text-amber-700 dark:text-amber-400',
+        kickerClass: 'text-amber-700 dark:text-amber-400',
+        stepDotClass: 'bg-amber-500 dark:bg-amber-400',
+        en: {
+          kicker: 'Paralinguistic Phenomena · Vocal Timbre & Speech',
+          title: 'Paralinguistic & Timbre Analysis',
+          overview: 'Human voice carries rich paralinguistic cues beyond words — from singing timbre nuances in classical vocal pedagogy to conflict escalation in conversational speech. Drawing on both musical training and speech engineering, this research builds interpretable supervised systems and domain datasets that connect expert auditory perception with machine learning models.',
+          bridgeNote: 'How it bridges Speech AI & Human Experts: Encodes vocal pedagogues\' perceptual timbre vocabulary into machine-learnable attributes (SVQTD), allowing AI tools to assist singing teachers and students in real vocal training.',
+          evolution: [
+            {
+              stage: '01',
+              period: '2016 – 2020 · Sun Yat-sen University',
+              title: 'Interdisciplinary Foundation in Music & Software Engineering',
+              desc: 'Admitted to SYSU as a music-talent student in Software Engineering, combining formal vocal training with computational signal processing and machine learning.'
+            },
+            {
+              stage: '02',
+              period: 'Apr 2021 · arXiv:2104.06004',
+              title: 'Paralinguistic Speech Escalation Detection',
+              desc: 'At Duke Kunshan University with Prof. Ming Li, applied transfer learning and acoustic-lexical information fusion to detect conflict escalation levels in spoken dialogue.'
+            },
+            {
+              stage: '03',
+              period: '2022 · EURASIP J. ASMP (SVQTD)',
+              title: 'Paralinguistic Singing Attribute Recognition for Vocal Pedagogy',
+              desc: 'Formalised classical tenor vocal pedagogy timbre descriptors into a supervised machine learning system and open dataset (SVQTD), bridging human vocal expertise and speech AI.'
+            }
+          ],
+          methods: [
+            { name: 'Paralinguistic Singing Attribute Recognition (SVQTD)', desc: 'Supervised machine learning framework and open dataset describing classical tenor solo singing voice attributes for vocal pedagogy.' },
+            { name: 'Acoustic-Lexical Escalation Detection', desc: 'Combines transfer learning with acoustic and lexical information fusion to detect conflict escalation levels from spoken dialogue.' }
+          ]
+        },
+        zh: {
+          kicker: '声音副语言现象 · 音色与语音分析',
+          title: '副语言与歌唱音色分析',
+          overview: '人声在语言内容之外还承载着丰富的副语言信息——从古典声乐教学中的细微音色质感，到真实对话中的情绪冲突升级。结合自身的声乐特长与语音工程背景，该方向致力于将人类专家的听觉感知经验转化为可计算的声学属性与开放数据集。',
+          bridgeNote: '如何连接语音 AI 与人类专家：将声乐教育专家对音色的主观专业描述转化为机器学习可识别的副语言属性（SVQTD），让 AI 工具切实辅助声乐教学与听觉分析。',
+          evolution: [
+            {
+              stage: '01',
+              period: '2016 – 2020 · 中山大学',
+              title: '音乐特长与软件工程的跨学科起点',
+              desc: '以音乐特长生考入中山大学软件工程专业，将声乐听觉训练与计算机算法和信号处理基础相结合。'
+            },
+            {
+              stage: '02',
+              period: '2021年4月 · arXiv:2104.06004',
+              title: '对话语音中的副语言冲突升级检测',
+              desc: '在昆山杜克大学李明教授课题组，探索结合迁移学习与声学-文本多模态融合，从语音中识别情绪与冲突升级程度。'
+            },
+            {
+              stage: '03',
+              period: '2022年 · EURASIP 期刊（SVQTD）',
+              title: '面向声乐教学的副语言歌唱属性识别',
+              desc: '将古典男高音声乐教学中的专业音色描述转化为监督学习任务并开源 SVQTD 数据集与代码，搭建人类声乐专家与语音 AI 的桥梁。'
+            }
+          ],
+          methods: [
+            { name: '副语言歌唱属性识别（SVQTD）', desc: '面向古典男高音独唱声乐教学的监督学习框架与开源数据集，实现歌唱音色属性的自动描述与分析。' },
+            { name: '声学-文本融合冲突升级检测', desc: '结合迁移学习与声学-文本多模态信息融合，从语音中识别对话情绪与冲突升级程度。' }
+          ]
+        },
+        paperIds: ['pub-2022-singing', 'pub-2021-escalation']
+      }
+    };
+
+    const state = {
+      lang: 'en',
+      theme: 'light',
+      filter: 'all',
+      query: '',
+      expandedAbstracts: new Set(),
+      activeResearchId: null,
+      researchCompact: false,
+      researchMinimized: false
+    };
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden', 'toast-enter');
+      void toast.offsetWidth;
+      toast.classList.add('toast-enter');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Copy failed — please select manually');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      const html = document.documentElement;
+      const moon = document.getElementById('themeIconMoon');
+      const sun = document.getElementById('themeIconSun');
+      if (theme === 'dark') {
+        html.classList.add('dark');
+        moon.classList.add('hidden');
+        sun.classList.remove('hidden');
+      } else {
+        html.classList.remove('dark');
+        moon.classList.remove('hidden');
+        sun.classList.add('hidden');
+      }
+      try { localStorage.setItem('yx_theme', theme); } catch (e) {}
+    }
+
+    function applyLanguage(lang) {
+      state.lang = lang;
+      const dict = I18N[lang];
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+      document.getElementById('langToggle').textContent = lang === 'en' ? '中文' : 'EN';
+      document.getElementById('pubSearch').placeholder = dict.search_placeholder;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+      renderPublications();
+      if (state.activeResearchId) {
+        renderResearchModal();
+      }
+      try { localStorage.setItem('yx_lang', lang); } catch (e) {}
+    }
+
+    function formatAuthors(authors) {
+      return authors.map(a =>
+        a === 'Yanze Xu'
+          ? `<strong class="font-semibold text-slate-900 dark:text-white underline decoration-blue-500/40 underline-offset-2">${a}</strong>`
+          : a
+      ).join(', ');
+    }
+
+    function renderPublications() {
+      const container = document.getElementById('pubList');
+      const emptyEl = document.getElementById('pubEmpty');
+      const statusEl = document.getElementById('pubCountStatus');
+      const q = state.query.trim().toLowerCase();
+
+      const filtered = PUBLICATIONS.filter(p => {
+        if (state.filter === 'xai' && p.category !== 'xai') return false;
+        if (state.filter === 'speech' && p.category !== 'speech') return false;
+        if (state.filter === 'first-author' && !p.firstAuthor) return false;
+        if (q) {
+          const hay = [p.title, p.authors.join(' '), p.venue, String(p.year), p.tags.join(' '), p.summary].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      statusEl.textContent = state.lang === 'zh'
+        ? `显示 ${filtered.length} / ${PUBLICATIONS.length} 篇`
+        : `Showing ${filtered.length} of ${PUBLICATIONS.length}`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      container.innerHTML = filtered.map(p => {
+        const isExpanded = state.expandedAbstracts.has(p.id);
+        const absLabel = state.lang === 'zh' ? (isExpanded ? '收起摘要' : '摘要') : (isExpanded ? 'Hide Abstract' : 'Abstract');
+
+        return `
+          <article class="pub-card rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-6 shadow-sm hover:border-blue-300 dark:hover:border-blue-800">
+            <div class="flex flex-wrap items-center gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-mono font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${p.date}</span>
+              ${p.isNew ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/80">NEW</span>` : ''}
+              ${p.highlight ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300">${state.lang === 'zh' ? '代表作' : 'Highlight'}</span>` : ''}
+              <span class="text-xs text-slate-500 dark:text-slate-400 italic">${p.venue}</span>
+            </div>
+
+            <h3 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white leading-snug">
+              ${p.title}
+            </h3>
+
+            <p class="mt-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-400">
+              ${formatAuthors(p.authors)}
+            </p>
+
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              ${p.summary}
+            </p>
+
+            <div class="mt-4 flex flex-wrap items-center gap-2">
+              ${p.links.map(l => `
+                <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-medium hover:bg-blue-50 dark:hover:bg-blue-950/70 hover:text-blue-700 dark:hover:text-blue-300 transition-colors">
+                  <i data-lucide="${l.icon}" class="w-3.5 h-3.5"></i>
+                  <span>${l.label}</span>
+                </a>
+              `).join('')}
+
+              <button type="button" data-action="abstract" data-id="${p.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                <i data-lucide="${isExpanded ? 'chevron-up' : 'chevron-down'}" class="w-3.5 h-3.5"></i>
+                <span>${absLabel}</span>
+              </button>
+
+              <button type="button" data-action="bibtex" data-id="${p.id}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                <i data-lucide="quote" class="w-3.5 h-3.5"></i>
+                <span>BibTeX</span>
+              </button>
+            </div>
+
+            ${isExpanded ? `
+              <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed bg-slate-50/80 dark:bg-slate-950/50 rounded-xl p-4">
+                <span class="font-semibold text-slate-800 dark:text-slate-100 block mb-1">${state.lang === 'zh' ? '摘要' : 'Abstract'}</span>
+                ${p.abstract}
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openBibtexModal(pubId) {
+      const pub = PUBLICATIONS.find(p => p.id === pubId);
+      if (!pub) return;
+      document.getElementById('bibtexModalTitle').textContent = pub.title;
+      document.getElementById('bibtexCode').textContent = pub.bibtex;
+      document.getElementById('bibtexModal').classList.remove('hidden');
+      window.__activeBibtex = pub.bibtex;
+    }
+
+    function closeBibtexModal() {
+      document.getElementById('bibtexModal').classList.add('hidden');
+    }
+
+    function updateFilterPills() {
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        const active = btn.getAttribute('data-filter') === state.filter;
+        if (active) {
+          btn.className = 'filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-slate-900 text-white dark:bg-white dark:text-slate-900';
+        } else {
+          btn.className = 'filter-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-slate-400';
+        }
+      });
+    }
+
+    function renderResearchModal() {
+      const id = state.activeResearchId;
+      if (!id || !RESEARCH_DIRECTIONS[id]) return;
+      const dir = RESEARCH_DIRECTIONS[id];
+      const copy = dir[state.lang];
+      const isZh = state.lang === 'zh';
+
+      const iconWrap = document.getElementById('researchModalIconWrap');
+      iconWrap.className = `w-9 h-9 rounded-xl ${dir.accentClass} flex items-center justify-center shrink-0`;
+      iconWrap.innerHTML = `<i data-lucide="${dir.icon}" class="w-4 h-4"></i>`;
+
+      const kickerEl = document.getElementById('researchModalKicker');
+      kickerEl.className = `text-[11px] font-mono uppercase tracking-wider ${dir.kickerClass}`;
+      kickerEl.textContent = copy.kicker;
+
+      document.getElementById('researchModalTitle').textContent = copy.title;
+      document.getElementById('researchMiniTitle').textContent = copy.title;
+
+      // Panel size state (Full vs Compact)
+      const panel = document.getElementById('researchModalPanel');
+      const sizeIcon = document.getElementById('researchSizeIcon');
+      const sizeLabel = document.getElementById('researchSizeLabel');
+      if (state.researchCompact) {
+        panel.className = 'w-full max-w-xl max-h-[75vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden transition-all duration-200';
+        sizeIcon.setAttribute('data-lucide', 'maximize-2');
+        sizeLabel.textContent = isZh ? '放大' : 'Expand';
+      } else {
+        panel.className = 'w-full max-w-4xl max-h-[90vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-2xl overflow-hidden transition-all duration-200';
+        sizeIcon.setAttribute('data-lucide', 'minimize-2');
+        sizeLabel.textContent = isZh ? '缩放' : 'Compact';
+      }
+
+      const relatedPapers = dir.paperIds.map(pid => PUBLICATIONS.find(p => p.id === pid)).filter(Boolean);
+
+      document.getElementById('researchModalBody').innerHTML = `
+        <div class="space-y-4">
+          <p class="text-sm sm:text-[15px] text-slate-700 dark:text-slate-300 leading-relaxed">${copy.overview}</p>
+          <div class="rounded-xl bg-blue-50/70 dark:bg-blue-950/40 border border-blue-200/70 dark:border-blue-900/60 p-4 text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+            <span class="font-semibold text-blue-800 dark:text-blue-300 block mb-1">${isZh ? '核心定位 · Speech AI × Human Experts' : 'Core Vision · Speech AI × Human Experts'}</span>
+            ${copy.bridgeNote}
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">${isZh ? '研究方向演进脉络' : 'Evolution of This Research Direction'}</h4>
+          <div class="relative pl-6 border-l-2 border-slate-200 dark:border-slate-800 space-y-4">
+            ${copy.evolution.map(ev => `
+              <div class="relative">
+                <span class="absolute -left-[29px] top-1 w-3 h-3 rounded-full ${dir.stepDotClass} ring-4 ring-white dark:ring-slate-900"></span>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-[11px] font-mono font-semibold text-slate-400 dark:text-slate-500">STAGE ${ev.stage}</span>
+                  <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${ev.period}</span>
+                </div>
+                <div class="mt-1 font-semibold text-sm text-slate-900 dark:text-white">${ev.title}</div>
+                <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">${ev.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">${isZh ? '核心方法论与关键技术' : 'Key Methodology & Approaches'}</h4>
+          <div class="grid grid-cols-1 ${state.researchCompact ? '' : (copy.methods.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-3')} gap-3">
+            ${copy.methods.map(m => `
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800 p-4">
+                <div class="font-semibold text-sm text-slate-900 dark:text-white">${m.name}</div>
+                <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${m.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <h4 class="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400">${isZh ? `相关论文（${relatedPapers.length} 篇）` : `Related Publications (${relatedPapers.length})`}</h4>
+          </div>
+          <div class="space-y-3">
+            ${relatedPapers.map(p => `
+              <div class="rounded-xl bg-white dark:bg-slate-950/50 border border-slate-200 dark:border-slate-800 p-4 hover:border-blue-300 dark:hover:border-blue-700 transition-colors">
+                <div class="flex flex-wrap items-center gap-2 mb-1">
+                  <span class="px-2 py-0.5 rounded-full text-[11px] font-mono bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${p.date}</span>
+                  <span class="text-xs text-slate-500 dark:text-slate-400 italic">${p.venue}</span>
+                </div>
+                <div class="font-semibold text-sm text-slate-900 dark:text-white leading-snug">${p.title}</div>
+                <div class="mt-1 text-xs text-slate-600 dark:text-slate-400">${formatAuthors(p.authors)}</div>
+                <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${p.summary}</p>
+                <div class="mt-3 flex flex-wrap items-center gap-2">
+                  ${p.links.map(l => `
+                    <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-xs font-medium hover:bg-blue-50 dark:hover:bg-blue-950/70 hover:text-blue-700 dark:hover:text-blue-300 transition-colors">
+                      <i data-lucide="${l.icon}" class="w-3 h-3"></i>
+                      <span>${l.label}</span>
+                    </a>
+                  `).join('')}
+                  <button type="button" data-modal-bibtex="${p.id}" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    <i data-lucide="quote" class="w-3 h-3"></i>
+                    <span>BibTeX</span>
+                  </button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function openResearchModal(id) {
+      state.activeResearchId = id;
+      state.researchMinimized = false;
+      state.researchCompact = false;
+      document.getElementById('researchMiniBar').classList.add('hidden');
+      document.getElementById('researchModal').classList.remove('hidden');
+      renderResearchModal();
+    }
+
+    function minimizeResearchModal() {
+      if (!state.activeResearchId) return;
+      state.researchMinimized = true;
+      document.getElementById('researchModal').classList.add('hidden');
+      document.getElementById('researchMiniBar').classList.remove('hidden');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function restoreResearchModal() {
+      if (!state.activeResearchId) return;
+      state.researchMinimized = false;
+      document.getElementById('researchMiniBar').classList.add('hidden');
+      document.getElementById('researchModal').classList.remove('hidden');
+      renderResearchModal();
+    }
+
+    function closeResearchModal() {
+      state.activeResearchId = null;
+      state.researchMinimized = false;
+      document.getElementById('researchModal').classList.add('hidden');
+      document.getElementById('researchMiniBar').classList.add('hidden');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Load saved preferences
+      let savedTheme = 'light';
+      let savedLang = 'en';
+      try {
+        savedTheme = localStorage.getItem('yx_theme') || 'light';
+        savedLang = localStorage.getItem('yx_lang') || 'en';
+      } catch (e) {}
+
+      applyTheme(savedTheme);
+      applyLanguage(savedLang);
+
+      // Theme toggle
+      document.getElementById('themeToggle').addEventListener('click', () => {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+      });
+
+      // Language toggle
+      document.getElementById('langToggle').addEventListener('click', () => {
+        applyLanguage(state.lang === 'en' ? 'zh' : 'en');
+      });
+
+      // Mobile menu
+      const mobileMenu = document.getElementById('mobileMenu');
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Copy email buttons
+      document.querySelectorAll('.copy-email-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          copyText('yanze.xu@outlook.com', state.lang === 'zh' ? '已复制邮箱：yanze.xu@outlook.com' : 'Copied yanze.xu@outlook.com');
+        });
+      });
+
+      // Filter pills
+      document.getElementById('filterBar').addEventListener('click', e => {
+        const btn = e.target.closest('.filter-pill');
+        if (!btn) return;
+        state.filter = btn.getAttribute('data-filter');
+        updateFilterPills();
+        renderPublications();
+      });
+
+      // Search input
+      const searchInput = document.getElementById('pubSearch');
+      const clearBtn = document.getElementById('clearSearchBtn');
+      searchInput.addEventListener('input', () => {
+        state.query = searchInput.value;
+        clearBtn.classList.toggle('hidden', !state.query);
+        renderPublications();
+      });
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        state.query = '';
+        clearBtn.classList.add('hidden');
+        renderPublications();
+      });
+
+      // Reset filters
+      document.getElementById('resetFiltersBtn').addEventListener('click', () => {
+        state.filter = 'all';
+        state.query = '';
+        searchInput.value = '';
+        clearBtn.classList.add('hidden');
+        updateFilterPills();
+        renderPublications();
+      });
+
+      // Publication card delegated actions (Abstract / BibTeX)
+      document.getElementById('pubList').addEventListener('click', e => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const action = btn.getAttribute('data-action');
+        const id = btn.getAttribute('data-id');
+        if (action === 'abstract') {
+          if (state.expandedAbstracts.has(id)) {
+            state.expandedAbstracts.delete(id);
+          } else {
+            state.expandedAbstracts.add(id);
+          }
+          renderPublications();
+        } else if (action === 'bibtex') {
+          openBibtexModal(id);
+        }
+      });
+
+      // Research direction cards & modal controls
+      document.getElementById('researchGrid').addEventListener('click', e => {
+        const card = e.target.closest('[data-research-id]');
+        if (!card) return;
+        openResearchModal(card.getAttribute('data-research-id'));
+      });
+      document.getElementById('toggleSizeResearchModal').addEventListener('click', () => {
+        state.researchCompact = !state.researchCompact;
+        renderResearchModal();
+      });
+      document.getElementById('minimizeResearchModal').addEventListener('click', minimizeResearchModal);
+      document.getElementById('closeResearchModal').addEventListener('click', closeResearchModal);
+      document.getElementById('restoreResearchModal').addEventListener('click', restoreResearchModal);
+      document.getElementById('dismissResearchMini').addEventListener('click', closeResearchModal);
+      document.getElementById('researchModal').addEventListener('click', e => {
+        if (e.target.id === 'researchModal') closeResearchModal();
+      });
+      document.getElementById('researchModalBody').addEventListener('click', e => {
+        const btn = e.target.closest('button[data-modal-bibtex]');
+        if (!btn) return;
+        openBibtexModal(btn.getAttribute('data-modal-bibtex'));
+      });
+
+      // BibTeX modal controls
+      document.getElementById('closeBibtexModal').addEventListener('click', closeBibtexModal);
+      document.getElementById('bibtexModal').addEventListener('click', e => {
+        if (e.target.id === 'bibtexModal') closeBibtexModal();
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          if (!document.getElementById('bibtexModal').classList.contains('hidden')) {
+            closeBibtexModal();
+          } else if (!document.getElementById('researchModal').classList.contains('hidden')) {
+            closeResearchModal();
+          }
+        }
+      });
+      document.getElementById('copyBibtexBtn').addEventListener('click', () => {
+        if (window.__activeBibtex) {
+          copyText(window.__activeBibtex, state.lang === 'zh' ? '已复制 BibTeX 引用' : 'BibTeX copied to clipboard');
+        }
+      });
+
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
 </body>
 </html>
